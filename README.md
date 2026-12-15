@@ -3,7 +3,7 @@
 This is a simple Unity project that communicates with an Arduino board, used in the context
 of a course teaching the basics of Arduino.  
 
-This was last tested using the `6000.0.63f1` version of Unity.
+This was last tested using the `6000.2.12f1` version of Unity.
 
 ---
 
